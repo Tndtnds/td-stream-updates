@@ -1,10 +1,1 @@
-{
-  "packageName": "tv.tnd.app",
-  "versionCode": 25,
-  "versionName": "0.5.7",
-  "apkUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/v0.5.7/TD-STREAM-0.5.7.apk",
-  "sha256": "c41e3a6d8fdde4f38fe2cf271a0956c790fdbafc53062fda2316bce107df19d6",
-  "bytes": 3565058,
-  "minSdk": 26,
-  "notes": "تفعيل التحديث اليدوي للتطبيق من Settings > App update."
-}
+{"packageName": "tv.tnd.app", "versionCode": 31, "versionName": "0.6.0", "apkUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/v0.6.0/TD-STREAM-0.6.0.apk", "sha256": "c6696f9423ec9d530f58f788f67b12be9df55565bbd5fcb7ecf0e1664f1a2946", "bytes": 3696130, "minSdk": 26, "notes": "صفحة رياضة جديدة، واسم القناة الناقلة وشعارها بجانب كل مباراة، وتحسينات العربية."}
