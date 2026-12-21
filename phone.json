@@ -1,10 +1,10 @@
 {
   "packageName": "tv.tnd.app.phone",
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apkUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/apps-v0.1.1/TD-STREAM-Phone-0.1.1.apk",
-  "sha256": "881ffa97e640271e937cfd5bcc8450b6129c47297dd243461ccdbc351a388de0",
-  "bytes": 4073748,
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apkUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/apps-v0.1.2/TD-STREAM-Phone-0.1.2.apk",
+  "sha256": "7fbc496e7814b585913956241f4c1dbadb77c22dc89e8a484cedbdc4398ee328",
+  "bytes": 4073752,
   "minSdk": 24,
-  "notes": "إضافة التحديث من داخل التطبيق."
+  "notes": "تحديث صفحة حول التطبيق بالاسم العام TD STREAM."
 }
