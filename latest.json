@@ -1,10 +1,10 @@
 {
   "packageName": "tv.tnd.app",
-  "versionCode": 44,
-  "versionName": "0.6.13",
-  "apkUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/v0.6.13/TD-STREAM-0.6.13.apk",
-  "sha256": "d71f174b03a59dd40ad5c975439b4feec5e52aa7bad43eab3d246d0d843d9ba4",
-  "bytes": 4655889,
+  "versionCode": 45,
+  "versionName": "0.6.14",
+  "apkUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/v0.6.14/TD-STREAM-0.6.14.apk",
+  "sha256": "f17f1c7a549a297dd9187741d68f029bb24217df96647e40b9a9f8ee25312c78",
+  "bytes": 4705569,
   "minSdk": 24,
   "notes": ""
 }
