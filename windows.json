@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "exeUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/apps-v0.1.3/TD-STREAM-Windows-0.1.4.exe",
-  "sha256": "6086112bc0751adb5a425baeb32a998a0899243f30127106a78e43e042e5a5c8",
-  "bytes": 121890304,
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "exeUrl": "https://github.com/Tndtnds/td-stream-updates/releases/download/apps-v0.1.5/TD-STREAM-Windows-0.1.5.exe",
+  "sha256": "3e81bd18621bbd53705f1b8b1224ad278c9b37228b04ff28a43345c79bec09a7",
+  "bytes": 122094080,
   "notes": ""
 }
